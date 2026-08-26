@@ -1,9 +1,16 @@
 ## 👋 About Me:
 
-Final-year Computer Science undergraduate  
-Strong interest in **Data Structures, Algorithms & Full-Stack Development**  
-Enjoy solving problems and building production-ready applications  
-Focused on performance, scalability, and clean design  
+👋 About Me
+
+Computer Science graduate with a B.Tech in Computer Science and Engineering.
+
+💻 Strong interest in Software Development, Data Structures & Algorithms, and Full-Stack Development.
+
+🚀 Experienced with Java, Spring Boot, REST APIs, React.js, JavaScript, SQL, and MySQL.
+
+🧩 Solved 250+ Data Structures and Algorithms problems across LeetCode and CodeChef.
+
+🔧 Interested in building reliable applications, solving complex problems, and continuously learning new technologies.
 
 ---
 
