@@ -1,4 +1,4 @@
-
+## 👋 About Me:
 Computer Science graduate with a B.Tech in Computer Science and Engineering.
 
 💻 Strong interest in Software Development, Data Structures & Algorithms, and Full-Stack Development.
