@@ -1,5 +1,3 @@
-## 👋 About Me:
-
 
 Computer Science graduate with a B.Tech in Computer Science and Engineering.
 
